@@ -209,4 +209,4 @@ streamlit run app.py
 - **Alerting System**: Integrate Twilio or SendGrid to dispatch automated SMS/Email alerts to subscribed users when a `Dense Fog` probability exceeds a certain threshold.
 
 ---
-Developed by Vaibhav Singh as Data Science Intern at Indian Meteorological Department.
+Developed by Akash Yadav as Data Science Intern at Indian Meteorological Department.
